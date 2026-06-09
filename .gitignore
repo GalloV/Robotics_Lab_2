@@ -1,0 +1,3 @@
+rgbd_dataset_freiburg1_xyz/
+*.tgz
+.venv/
